@@ -68,7 +68,7 @@
     <!-- Run from the command line only: CI reads project.version with help:evaluate, and a
          release bumps it with versions:set. Pinned here so both behave the same everywhere. -->
     <maven-help-plugin.version>3.6.0</maven-help-plugin.version>
-    <versions-maven-plugin.version>2.25.2</versions-maven-plugin.version>
+    <versions-maven-plugin.version>2.25.3</versions-maven-plugin.version>
     <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
     <central-publishing-maven-plugin.version>0.12.0</central-publishing-maven-plugin.version>
     <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
